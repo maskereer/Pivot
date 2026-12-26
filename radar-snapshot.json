@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T03:18:04.876Z",
+  "updatedAt": "2026-12-26T10:31:33.758Z",
   "coins": {
     "BTC": {
       "symbol": "BTCUSDT",
       "price": 0,
       "binanceOiUsd": 0,
-      "okxOiUsd": 2208019122,
+      "okxOiUsd": 2207927550,
       "whales": {
-        "long": 360689,
-        "short": 138363751,
-        "total": 138724440,
-        "mL": 120230,
-        "mS": 4235319,
-        "pL": 142,
-        "pS": 499172,
+        "long": 193889,
+        "short": 57729804,
+        "total": 57923693,
+        "mL": 64630,
+        "mS": 1568640,
+        "pL": 150,
+        "pS": 5976620,
         "liqL": 0,
         "liqS": 0,
         "nLiq": 0,
-        "wallets": 6,
+        "wallets": 5,
         "n": 40
       }
     },
@@ -25,19 +25,19 @@
       "symbol": "ETHUSDT",
       "price": 0,
       "binanceOiUsd": 0,
-      "okxOiUsd": 1229248945,
+      "okxOiUsd": 1250756216,
       "whales": {
-        "long": 949418,
-        "short": 69318814,
-        "total": 70268232,
-        "mL": 112602,
-        "mS": 3016232,
-        "pL": -3502,
-        "pS": 6424244,
+        "long": 1297,
+        "short": 69721580,
+        "total": 69722877,
+        "mL": 432,
+        "mS": 3046721,
+        "pL": 1,
+        "pS": 6635123,
         "liqL": 0,
         "liqS": 0,
         "nLiq": 0,
-        "wallets": 6,
+        "wallets": 5,
         "n": 40
       }
     }
